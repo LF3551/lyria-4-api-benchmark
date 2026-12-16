@@ -1,0 +1,9 @@
+{
+  "model": "lyria-4",
+  "api_version": "v1beta",
+  "api_revision": "2026-05-20",
+  "timeout_ms": 300000,
+  "price_per_request_usd": 0.10,
+  "turn1_prompt": "[0:00 - 0:10] Intro: Warm analog synth arpeggio at 112 BPM in A minor.\n[0:10 - 0:35] Verse 1: Punchy 80s gated drums enter with clear female vocals singing original lyrics about debugging servers under neon city rain.\n[0:35 - 0:55] Chorus: Soaring synth brass hook and driving bassline.\n[0:55 - 1:05] Outro: Clean analog synth fade-out.",
+  "turn2_stem_edit_prompt": "Swap the synth brass lead in the Chorus for a clean electric guitar lead while keeping the drums, bassline, tempo, and vocals intact."
+}

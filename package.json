@@ -1,0 +1,11 @@
+{
+  "name": "lyria-4-api-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible Gemini API v1beta verification suite for Google Lyria 4 (48 kHz MP3/WAV headers, C2PA chunks, multi-turn stem editing via previous_interaction_id, and guardrail probes).",
+  "scripts": {
+    "verify": "node verify_lyria4.mjs",
+    "guardrails": "node verify_lyria4.mjs --guardrails-only"
+  }
+}
