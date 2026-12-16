@@ -2,9 +2,10 @@
 
 Reproducible Node.js (zero external dependencies, Node 20+) verification harness for **Google Lyria 4 (`models/lyria-4`)** on the Gemini Interactions API (`v1beta`).
 
-Companion engineering teardown and FinOps analysis:
+Companion engineering teardown, FinOps analysis, and live audio demo:
 - **English:** [Google Lyria 4 Explained: Plan-First Stem Editing, $0.10 API Traps, Flow Music & Suno vs. Udio](https://www.alekseialeinikov.com/en/blog/topics/ai/google-lyria-4-explained-stem-editing-api-pricing-vs-suno-udio)
 - **Deutsch:** [Google Lyria 4 erklärt: Stem-Editing, 0,10-$-API-Fallen, Flow Music & Vergleich mit Suno / Udio](https://www.alekseialeinikov.com/de/blog/topics/ai/google-lyria-4-erklaert-stem-editing-api-preise-vs-suno-udio)
+- **Live 48 kHz A/B Audio Demo (YouTube):** [Turn 1 (Synth Brass) vs. Turn 2 Surgical Electric Guitar Stem-Swap](https://www.youtube.com/watch?v=_XdqVpAVVdU)
 
 ## What It Verifies
 
