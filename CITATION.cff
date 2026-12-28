@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "Google Lyria 4 Explained: Plan-First Stem Editing, $0.10 API Traps, Flow Music & Suno vs. Udio — Reproducible Benchmark (lyria-4-api-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/lyria-4-api-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/ai/google-lyria-4-explained-stem-editing-api-pricing-vs-suno-udio"
+license: MIT
+date-released: "2026-12-16"
+preferred-citation:
+  type: article
+  title: "Google Lyria 4 Explained: Plan-First Stem Editing, $0.10 API Traps, Flow Music & Suno vs. Udio"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/ai/google-lyria-4-explained-stem-editing-api-pricing-vs-suno-udio"
